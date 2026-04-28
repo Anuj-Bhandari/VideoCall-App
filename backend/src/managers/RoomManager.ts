@@ -6,7 +6,7 @@ interface Room {
     user1: User,
     user2: User,
 }
-
+// signalling server
 export class RoomManager {
     private rooms: Map<string, Room>
     constructor() {
